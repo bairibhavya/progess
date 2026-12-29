@@ -1,0 +1,6 @@
+Daymark V4
+Windows: Extract the ZIP, install Node.js 24, then double-click Start-Daymark.bat. Open http://127.0.0.1:4173 in Chrome. Keep the terminal open. Other platforms: npm run dev. Run npm test for the automated checks.
+For static hosting deploy only Vercel-local-only as a plain static site, with no build command. The static and local versions have no login or sync. Each browser and address has its own data. For cross-device records use the private hosted Daymark app with sync enabled. Self-hosting the private backend needs authenticated user identity from a trusted gateway and a BUCKET storage binding. Never expose that backend directly.
+Start with one task. Review the timer when you finish to record actual focus. Compare totals on the performance chart. Coaching suggestions use rules based on recent sessions.
+Set check-ins in Reminders. Keep the tab active for in-app alerts. For alerts while closed, import the calendar file into Google Calendar and enable notifications. Avoid duplicate imports.
+Before changing browsers or restoring, save a full .daymark backup including your ZIP attachments. Records-only exports and sync exclude files. Restore replaces records and disables reminders and sync. Backups are unencrypted. Store privately. Keep passwords and API keys in a password manager. Record only account names and vault references here.

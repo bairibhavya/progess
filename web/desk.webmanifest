@@ -1,0 +1,1 @@
+{"name":"Daymark","short_name":"Daymark","start_url":"/","display":"standalone","background_color":"#f6f7fc","theme_color":"#343274","icons":[{"src":"/mark.svg","sizes":"any","type":"image/svg+xml"}],"shortcuts":[{"name":"Check in","url":"/#checkin"},{"name":"Rescue mode","url":"/#rescue"},{"name":"New lead","url":"/#lead"}]}

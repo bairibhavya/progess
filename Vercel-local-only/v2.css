@@ -1,0 +1,16 @@
+body{font-size:16px;background:radial-gradient(ellipse at top right,#fff4e2,transparent 44%),linear-gradient(115deg,#eff0ff,#f7f8ff 60%);min-height:100vh}
+header,.card{backdrop-filter:blur(22px);background:#ffffffcd;box-shadow:0 6px 24px #30296905}
+.card{overflow-wrap:anywhere}.hero{box-shadow:0 14px 32px #3520791a}.tag{font-size:13px}.grid>div{min-width:0}.grid>.card{margin-top:0}
+.item button,.mini{font-size:14px}.soft:hover{background:#dfddff}
+.hero .ghost:hover{color:white}.hero .white:hover{background:#efedff}
+.timer{right:18.18%;transform:translate(50%,-50%)}
+.strip{margin-top:15px;gap:9px}.strip button{font-size:14px}
+.metric{font-size:clamp(22px,3vw,33px);letter-spacing:-1px;display:block;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:14px;margin:18px 0}
+.stats>div{padding:14px;border-radius:15px;background:#eeedff88}
+dialog[open],.grid,.card{animation:show .24s ease}
+.dark{color-scheme:dark;background:linear-gradient(120deg,#13152b,#1d2034);color:#f3efff}
+.dark :is(header,dialog,.card,.line,input,textarea,select,.drop){background:#24273b;color:#f8f7ff;border-color:#444967}
+.dark :is(.muted,p,small){color:#bdc3de}.dark :is(.tag,a,nav button){color:#d6ceff}.dark .on,.dark .soft,.dark .stats>div,.dark button:hover:not(.gold,.white){background:#454475;color:white}.dark .solid{background:#6159bb}.dark .item{border-color:#40445b}.notice{color:#222540}
+@media(max-width:990px){nav{order:3;width:100%;overflow:auto;flex-wrap:nowrap}nav button{white-space:nowrap}header{padding:12px 4%}.brand{font-size:19px}header .row{gap:5px}header .line{font-size:14px;padding:8px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.timer{right:116px;bottom:80px;transform:translate(50%,50%)}.hero{padding-bottom:183px}.hero .left{max-width:100%}.hero .art{pointer-events:none}.strip button{flex:auto}.top{gap:10px}.row .fill{min-width:90px}.item .fill{min-width:min(100%,145px)}.grid{gap:14px}.top h1{font-size:26px}input,select,textarea{font-size:16px}}

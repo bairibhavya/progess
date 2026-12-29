@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"build":"node portable.mjs","dev":"node portable.mjs && node preview.mjs","test":"node portable.mjs && node scripts/validate-artifact.mjs && node checks.mjs"}}
